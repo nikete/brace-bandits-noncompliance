@@ -1,0 +1,22 @@
+.DS_Store
+
+# Paper build outputs
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.pdf
+
+# Python caches and local environments
+empirical/.pytest_cache/
+empirical/**/__pycache__/
+empirical/.venv/
+
+# Generated empirical artifacts beyond the committed main bundle
+empirical/artifacts/latest/
+empirical/artifacts/latest_generalized/
+empirical/artifacts/latest_joint/
+empirical/artifacts/latest_objective_choice/
+empirical/artifacts/latest_objective_choice_focus/
+
+# Lean build outputs
+lean/.lake/
